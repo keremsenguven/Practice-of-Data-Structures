@@ -1,12 +1,14 @@
-package ders17;
 
-public class Node {
-int data;
-Node left;
-Node right;
-public Node(int data) {
-	this.data = data;
-	left = null;
-	right = null;
-}
+public class Node<T>{
+	
+	T data;
+	Node<T> next;
+	
+	Node(T data){
+		
+		this.data = data;
+		next = null;
+		
+		
+	}
 }
