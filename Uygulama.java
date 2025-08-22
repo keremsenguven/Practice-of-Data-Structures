@@ -1,22 +1,34 @@
-package ders17;
 
 public class Uygulama {
-	public static void main(String[]args) {
-		Btree bt1 = new Btree();
+
+	public static void main(String[] args) {
+		HashTable hs = new HashTable(5);
 		
-		bt1.root= bt1.insert(bt1.root,10);
-		bt1.root= bt1.insert(bt1.root,5);
-		bt1.root= bt1.insert(bt1.root,15);
-		bt1.root= bt1.insert(bt1.root,20);
-		bt1.root= bt1.insert(bt1.root,4);
-		bt1.root= bt1.insert(bt1.root,8);
-		bt1.root= bt1.insert(bt1.root,12);
+		hs.ekle(0,"ahmet");
+		hs.ekle(10,"mehmet");
 		
 		
-		bt1.delete(bt1.root, 5);
-		bt1.delete(bt1.root, 20);
-		bt1.delete(bt1.root, 10);
-		bt1.inOrder(bt1.root);
+		hs.ekle(3,"hasan");
+		hs.ekle(4,"hüseyin");
+		
+		
+		hs.ekle(2,"ayşe");
+		hs.ekle(22,"fatma");
+		
+		hs.ekle(15,"beyza");
+		hs.ekle(9,"ece");
+		
+		
+		
+		
+		
+		hs.yazdır();
+		
+		
+
+		
+	
+
 	}
 
 }

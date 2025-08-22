@@ -1,14 +1,14 @@
 
-public class Node<T>{
+public class Node {
 	
-	T data;
-	Node<T> next;
+	int data;
+	Node next;
 	
-	Node(T data){
+	Node(int x){
 		
-		this.data = data;
+		data = x;
 		next = null;
-		
-		
 	}
+	
+
 }
